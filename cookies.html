@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Política de Cookies — Sabor Kebab Pizzería</title>
+  <meta name="robots" content="noindex,follow"/>
+  <link rel="canonical" href="https://www.saborkebabpizzeria.com/cookies.html"/>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"/>
+  <link rel="stylesheet" href="styles.css?v=20260621"/>
+  <style>
+    .legal-page { max-width: 800px; margin: 0 auto; padding: 120px 24px 80px; }
+    .legal-page h1 { font-family: var(--display); font-size: clamp(2rem,5vw,3.5rem); color: var(--gold); margin-bottom: 2rem; }
+    .legal-page h2 { font-family: var(--display); font-size: 1.4rem; color: var(--accent); margin: 2.5rem 0 .75rem; }
+    .legal-page p, .legal-page li { color: var(--cream); opacity: .85; line-height: 1.8; margin-bottom: .75rem; }
+    .legal-page ul { padding-left: 1.5rem; }
+    .legal-page a { color: var(--gold); }
+    .legal-page table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.85rem; }
+    .legal-page th, .legal-page td { padding:.6rem 1rem; border:1px solid rgba(255,255,255,.1); color:var(--cream); opacity:.85; text-align:left; vertical-align:top; }
+    .legal-page th { background:rgba(201,133,58,.15); }
+    .back-link { display: inline-flex; align-items: center; gap: .5rem; color: var(--gold); text-decoration: none; margin-bottom: 2rem; font-size: .9rem; }
+    .back-link:hover { opacity: .8; }
+    .badge-necessary { background:#22543d; color:#9ae6b4; padding:.15rem .5rem; border-radius:4px; font-size:.75rem; font-weight:600; }
+    .badge-analytics  { background:#744210; color:#fbd38d; padding:.15rem .5rem; border-radius:4px; font-size:.75rem; font-weight:600; }
+    .cookie-manage-btn { display:inline-block; margin-top:1rem; padding:.75rem 1.5rem; background:var(--accent); color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled" style="position:sticky;top:0">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Volver al inicio">
+        <span class="logo-text">Sabor<span class="logo-accent">Kebab</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <a href="index.html" class="back-link">← Volver al inicio</a>
+    <h1>Política de Cookies</h1>
+
+    <p>Esta política explica qué cookies utilizamos en <strong>saborkebabpizzeria.com</strong>, para qué las usamos y cómo puedes gestionarlas, de conformidad con el artículo 22.2 de la Ley 34/2002 (LSSICE) y el Reglamento General de Protección de Datos (RGPD).</p>
+
+    <h2>¿Qué es una cookie?</h2>
+    <p>Una cookie es un pequeño fichero de texto que un sitio web almacena en tu dispositivo cuando lo visitas. Permite que el sitio recuerde información sobre tu visita para mejorar tu experiencia.</p>
+
+    <h2>Cookies que utilizamos</h2>
+    <table>
+      <tr>
+        <th>Nombre</th>
+        <th>Tipo</th>
+        <th>Duración</th>
+        <th>Finalidad</th>
+        <th>Titular</th>
+      </tr>
+      <tr>
+        <td><code>sk_cart</code></td>
+        <td><span class="badge-necessary">Necesaria</span></td>
+        <td>Sesión / localStorage</td>
+        <td>Guardar el contenido del carrito de pedidos</td>
+        <td>Sabor Kebab Pizzería</td>
+      </tr>
+      <tr>
+        <td><code>sk_cookies</code></td>
+        <td><span class="badge-necessary">Necesaria</span></td>
+        <td>1 año / localStorage</td>
+        <td>Recordar tu elección sobre cookies (aceptar / rechazar)</td>
+        <td>Sabor Kebab Pizzería</td>
+      </tr>
+      <tr>
+        <td><code>_ga</code>, <code>_ga_*</code></td>
+        <td><span class="badge-analytics">Analítica</span></td>
+        <td>2 años</td>
+        <td>Análisis anónimo de visitas con Google Analytics 4 (solo si aceptas)</td>
+        <td>Google LLC</td>
+      </tr>
+      <tr>
+        <td>Cookies de iframe Google Maps</td>
+        <td><span class="badge-analytics">Analítica / Funcional</span></td>
+        <td>Variable</td>
+        <td>Mostrar el mapa interactivo de ubicación</td>
+        <td>Google LLC</td>
+      </tr>
+    </table>
+
+    <p><strong>No utilizamos cookies publicitarias ni de seguimiento entre sitios.</strong></p>
+
+    <h2>Cookies de terceros</h2>
+    <p>El mapa de Google Maps embebido en nuestra web puede establecer cookies propias de Google. Consulta la <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener">política de cookies de Google</a> para más información.</p>
+    <p>Si realizas un pedido, el procesador de pagos <strong>Stripe</strong> puede establecer cookies necesarias para el proceso de pago seguro. Consulta la <a href="https://stripe.com/es/cookie-settings" target="_blank" rel="noopener">política de cookies de Stripe</a>.</p>
+
+    <h2>¿Cómo gestionar las cookies?</h2>
+    <p>Puedes retirar tu consentimiento o modificar tus preferencias en cualquier momento:</p>
+    <button class="cookie-manage-btn" onclick="localStorage.removeItem('sk_cookies'); location.reload();">
+      Restablecer preferencias de cookies
+    </button>
+    <p style="margin-top:1rem">También puedes configurar tu navegador para bloquear o eliminar cookies. Ten en cuenta que desactivar las cookies necesarias puede afectar al funcionamiento del carrito y el pedido:</p>
+    <ul>
+      <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener">Chrome</a></li>
+      <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias" target="_blank" rel="noopener">Firefox</a></li>
+      <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari</a></li>
+      <li><a href="https://support.microsoft.com/es-es/windows/eliminar-y-administrar-cookies-168dab11-0753-043d-7c16-ede5947fc64d" target="_blank" rel="noopener">Edge</a></li>
+    </ul>
+
+    <h2>Actualizaciones de esta política</h2>
+    <p>Podemos actualizar esta Política de Cookies cuando sea necesario. La fecha de última actualización aparece al pie de esta página. Te recomendamos revisarla periódicamente.</p>
+
+    <p style="margin-top:3rem;font-size:.85rem;opacity:.6"><em>Última actualización: junio 2026</em></p>
+  </main>
+
+  <footer style="text-align:center;padding:2rem;color:var(--cream);opacity:.5;font-size:.85rem">
+    © 2026 Sabor Kebab Pizzería · <a href="legal.html" style="color:inherit">Aviso Legal</a> · <a href="privacidad.html" style="color:inherit">Privacidad</a> · <a href="cookies.html" style="color:inherit">Cookies</a> · <a href="terminos.html" style="color:inherit">Términos</a>
+  </footer>
+</body>
+</html>

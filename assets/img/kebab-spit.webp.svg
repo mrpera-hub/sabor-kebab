@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><radialGradient id="g" cx="50%" cy="40%" r="60%"><stop offset="0%" stop-color="#e06030"/><stop offset="100%" stop-color="#1a0800"/></radialGradient></defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <text x="400" y="280" text-anchor="middle" font-family="serif" font-size="72" fill="#ffcc44" opacity=".35">🔥</text>
+  <text x="400" y="360" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#f5e6cc" opacity=".35">Asador de kebab</text>
+</svg>

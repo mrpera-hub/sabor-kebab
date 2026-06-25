@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://www.saborkebabpizzeria.com/</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.saborkebabpizzeria.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.saborkebabpizzeria.com/?lang=ca"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.saborkebabpizzeria.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.saborkebabpizzeria.com/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.saborkebabpizzeria.com/"/>
+  </url>
+
+  <url>
+    <loc>https://www.saborkebabpizzeria.com/legal.html</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+  <url>
+    <loc>https://www.saborkebabpizzeria.com/privacidad.html</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+  <url>
+    <loc>https://www.saborkebabpizzeria.com/cookies.html</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+  <url>
+    <loc>https://www.saborkebabpizzeria.com/terminos.html</loc>
+    <lastmod>2026-06-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+
+</urlset>

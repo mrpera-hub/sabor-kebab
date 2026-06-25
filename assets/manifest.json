@@ -1,0 +1,20 @@
+{
+  "name": "Sabor Kebab Pizzería",
+  "short_name": "Sabor Kebab",
+  "description": "Kebab & Pizza artesanal en Cerdanyola del Vallès. Carne 100% HALAL. Delivery y recogida.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8B1A2F",
+  "lang": "es",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "categories": ["food", "lifestyle"],
+  "shortcuts": [
+    { "name": "Ver Menú",    "url": "/#menu",     "description": "Ver nuestra carta completa" },
+    { "name": "Favoritos",   "url": "/#favoritos", "description": "Tus comidas favoritas" },
+    { "name": "Mis pedidos", "url": "/#pedidos",   "description": "Historial de pedidos" }
+  ]
+}

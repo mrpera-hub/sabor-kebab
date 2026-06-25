@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oP 'ChIJ[A-Za-z0-9_-]+' \"/c/Users/hecto/Downloads/SABOR KEBAB - Google Maps.html\" | head -5)",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell(stripe --version 2>&1)"
+    ]
+  }
+}
